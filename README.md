@@ -1,15 +1,16 @@
 # Sound Garden
 
-A peaceful, single-file HTML5 Canvas and Web Audio API sound garden.
+A small browser garden you can open anytime — no app, no login, no setup.
 
-## Features
-- **Plant Varieties:** Trees (Cherry Blossom, Pine/Deodar, Banyan/Oak), Flowers (Lotus/Kamal, Sunflower/Surajmukhi, Night Jasmine/Raat ki Rani), Bamboo Grove, and Moss Stone.
-- **Time & Weather:** Live real-time clock sync plus Dawn, Day, Sunset, Dusk, and Night (with stars and shooting stars), paired with Clear, Breeze, Light Rain, Mist, and Thunderstorm modes.
-- **Nature-Synced Behavior:** Birds shelter in rain/storms, butterflies stay out in clear/breeze daytime, fireflies shift with weather, sunflowers track the sun, and lotuses close at night.
-- **Clean View & Controls:** D Major Pentatonic Web Audio synth, Hide UI (`H`), Fullscreen (`F`), snapshot export, and an About modal with English/Hindi toggle.
+## Why use it
+Most apps want your attention, streaks, or output. This one doesn't. If your head feels noisy after studying, scrolling, or a long day, it gives you a quiet corner to build something small, change the weather, and sit with gentle sound for a few minutes.
 
-## How to Run
-Download `index.html` (or `sound_garden.html`) and open it in any modern browser, or enable **GitHub Pages** in repository settings to view it online.
+## How to use it
+1. Open the live link and tap **Enter Sound Garden** (browsers need that tap to unlock audio).
+2. Pick **Trees**, **Flowers**, **Bamboo**, or **Moss Stone** from the bottom bar and place them around the meadow.
+3. Switch time and weather to watch the mood change — birds tuck in during rain or storms, butterflies show up on clear/breezy days, and night shifts the glow.
+4. Hit **Hide UI** (`H`) when you just want to watch without accidental clicks, and **Fullscreen** (`F`) to clear out the browser bars.
+5. Grab a snapshot if you build a corner you want to keep.
 
-## Idea & Credit
-Concept by **Tushar**.
+## Idea
+**Tushar**
